@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi all, I'm SushiGray ⚡
 
-<!--
-**SushiGray/SushiGray** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer who is into manga and game dev
 
-Here are some ideas to get you started:
+> Sup! Data analyst | mechanical keyboards & cooking | speaks Danish 🎧 📚
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** Scala, Kotlin, C & Linux, Bash, Rust & WebAssembly
+
+### Quick intro
+
+- 🔭 Currently building a game prototype
+- 💬 Ask me about web performance
+- 🎯 Interested in performance and developer tooling
+- 🗣️ Speaks Vietnamese, Arabic & a bit of Estonian
+
+_Have a good one!_
